@@ -21,6 +21,15 @@
   });
   sync();
 
+  // Tagasi üles: kerib alati lehe algusesse (päis on kleepuv, seega ankur üksi ei tööta)
+  document.querySelectorAll('a[href="#top"]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+    });
+  });
+
   // Kontaktivorm: avab külastaja e-posti rakenduse valmis kirjaga (serverit pole vaja)
   const form = document.getElementById('contact-form');
   if (!form) return;
