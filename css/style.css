@@ -77,7 +77,7 @@ main:focus{outline:none}
 .hello{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);font-weight:600;margin-bottom:6px}
 .big{font-size:clamp(52px,9vw,104px);font-weight:700;letter-spacing:-.02em;line-height:1.02;text-shadow:4px 4px 0 var(--accent-deep)}
 .big span{color:var(--accent);text-shadow:4px 4px 0 var(--shadow-2)}
-.tagline{font-family:var(--head);font-size:clamp(24px,3.6vw,40px);font-weight:600;line-height:1.2;margin:18px 0 18px;max-width:20ch;color:var(--text)}
+.tagline{font-family:var(--head);font-size:clamp(24px,3.6vw,40px);font-weight:600;line-height:1.2;margin:18px 0 18px;max-width:24ch;color:var(--text)}
 .hero-text{max-width:56ch;font-size:18px}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 22px;border-radius:8px;border:2px solid var(--accent);background:var(--accent);color:var(--bg-top);font:700 16px/1.2 var(--body);text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--accent-deep);transition:transform .15s,box-shadow .15s}
@@ -232,3 +232,8 @@ main:focus{outline:none}
 .school figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
 .school figcaption a{color:inherit}
 .school figcaption a:hover{color:var(--accent)}
+
+/* Tagasi üles */
+.totop-wrap{display:flex;justify-content:center;margin:64px 0 0}
+.totop{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border:1px solid var(--card-line);border-radius:999px;color:var(--soft);font-weight:700;font-size:15px;text-decoration:none;background:var(--card)}
+.totop:hover{border-color:var(--accent);color:var(--accent)}
